@@ -8,7 +8,7 @@
 
 - **資料與證據：** Binance Spot、USD-M 研究資料、來源追蹤、時間點一致的資料視圖，以及不接觸未來結果的預檢。
 - **受治理的研究流程：** 分階段量測、封存研究標準與產物、明確的科學決策，以及受保護的證據邊界。
-- **自主開發研究：** Agent 在限定範圍內操作 Stage 1–3，並能進行 Stage4A 設計準備；研究採用確定性驗證與科學協作。完成的 Campaign 可經 READY 發布及 GitHub 流程整合。
+- **自主 Development 研究：** Agent 自主選擇及迭代研究方法。已實作的 Stage Campaign 支援 Stage 1–3 與 bounded Stage4A preparation，採用確定性驗證與科學協作。完成的 Campaign 可經 READY 發布及 GitHub 流程整合。
 - **共用策略語意：** Research 與 Trading 使用中立的策略引擎，經由 Catalog 與 Deployment Manifest 明確綁定策略。
 - **受控交易：** 離線重播、Shadow 與受權限限制的 Binance Spot Testnet。多部署 Host 支援全域與各部署風控、原子資金預留、持久化狀態、交易所對帳與復原。
 - **工程檢查：** 型別檢查、程式碼檢查、單元、整合與離線端到端（E2E）測試。
