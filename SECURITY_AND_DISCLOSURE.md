@@ -13,6 +13,6 @@ The public portfolio does **not** include:
 - credentials or private infrastructure details
 - internal agent instructions
 
-Only content placed under `docs/portfolio/` is intended for public synchronization.
+Only content placed under `docs/showcase/` is intended for public synchronization.
 
 The public repository is a technical overview, not a runnable copy of the private research system.

@@ -22,4 +22,4 @@
 
 ## 自動化驗證，不等於科學判斷
 
-確定性驗證能核對 Criteria、Artifact Identity、資料可用性及封存依據，卻無法證明因果設計或科學價值。`research-campaign-operator` Skill 在重要的科學設計與解讀決策中安排方法與證據 Reviewer 提供獨立意見，但不把兩人同意當成機械閘門。Terminal 結果可經 READY 整合進 Git 歷史，卻不會因此取得下單或 Protected Holdout 權限。**取捨：** 保留自主研究效率，同時不把流程自動化誤認為獨立科學確認。
+研究證據驗證能核對已提交檔案的雜湊與 commit 引用，卻無法證明因果設計或科學價值。方法與證據 Reviewer 可提供獨立意見；研究結果也可透過共享發布流程整合進 Git 歷史。這些都不會產生下單或 Protected Holdout 權限。**取捨：** 讓研究證據可驗證，同時保留科學解讀與資金授權的獨立判斷。
